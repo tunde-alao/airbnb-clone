@@ -13,7 +13,7 @@ class AppPadding {
   static const EdgeInsets pt2 = EdgeInsets.only(top: 16.0);
   static const EdgeInsets pb2 = EdgeInsets.only(bottom: 16.0);
   static const EdgeInsets pl2 = EdgeInsets.only(left: 16.0);
-  static const EdgeInsets pr2 = EdgeInsets.only(right: 16.0);
+  static const EdgeInsets pr2 = EdgeInsets.only(left: 16.0);
   static const EdgeInsets pv2 = EdgeInsets.symmetric(vertical: 16.0);
   static const EdgeInsets ph2 = EdgeInsets.symmetric(horizontal: 16.0);
 
